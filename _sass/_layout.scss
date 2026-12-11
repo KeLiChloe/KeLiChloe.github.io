@@ -479,6 +479,10 @@ footer .container {
   }
 }
 
+.container.cv-page-container {
+  max-width: min(calc(100% - 2rem), 1100px);
+}
+
 .cv-page {
   .cv-toolbar {
     margin-bottom: 1.25rem;
@@ -521,7 +525,7 @@ footer .container {
     iframe {
       display: block;
       width: 100%;
-      height: min(80vh, 960px);
+      height: min(92vh, 1120px);
       border: 0;
     }
   }
