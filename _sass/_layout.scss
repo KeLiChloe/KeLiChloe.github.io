@@ -85,6 +85,22 @@ body.sticky-bottom-footer {
     margin-bottom: 0.625rem;
   }
 
+  h2 {
+    margin: 0 0 0.6rem;
+    padding: 0;
+    border: 0;
+    font-size: var(--fs-section);
+    line-height: 1.4;
+  }
+
+  h3 {
+    margin-top: 1.5rem;
+  }
+
+  .research-bib {
+    padding-left: 1.25rem;
+  }
+
   p {
     margin-bottom: 1rem;
   }
@@ -137,6 +153,11 @@ body.sticky-bottom-footer {
   }
 }
 
+.research-methodology-description {
+  margin: 0;
+  color: var(--global-text-color);
+}
+
 .navbar,
 .navbar-brand,
 .nav-link {
@@ -171,7 +192,7 @@ footer .container {
     var(--research-accent-soft) 100%
   );
 
-  h2 {
+  .research-stream-title {
     width: auto;
     max-width: none;
     margin: 0 0 0.85rem;
@@ -183,8 +204,63 @@ footer .container {
   }
 
   .research-bib {
-    margin: 0;
+    margin: 1.25rem 0 0;
   }
+}
+
+.research-methodologies {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2rem;
+  margin: 1.5rem 0 2.5rem;
+  padding: 1.5rem;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 10px;
+  background: var(--global-card-bg-color);
+}
+
+.research-streams {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 2rem;
+  margin: 1rem 0 3rem;
+}
+
+.research-streams > .research-stream {
+  margin: 0;
+}
+
+.container.research-page-container {
+  max-width: min(calc(100% - 2rem), 1000px);
+}
+
+.research-stream .research-stream-label {
+  margin: 1.1rem 0 0.25rem;
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-semibold);
+  color: var(--global-heading-color);
+}
+
+.research-methodology {
+  padding: 1.25rem 1.4rem;
+  border-top: 3px solid var(--global-theme-color);
+  background: var(--global-card-bg-color);
+
+  h3 {
+    margin: 0 0 0.4rem;
+    font-size: var(--fs-section);
+  }
+
+  p {
+    margin: 0;
+    color: var(--global-text-color);
+  }
+}
+
+@media (max-width: 600px) {
+  .research-methodologies,
+  .research-streams { grid-template-columns: 1fr; gap: 1rem; }
 }
 
 .research-stream-lead {
