@@ -108,6 +108,13 @@ html[data-theme='dark'] {
   .research-stream {
     --research-accent: #d48aa0;
     --research-accent-soft: rgba(212, 138, 160, 0.12);
+    --research-accent-border: rgba(212, 138, 160, 0.32);
+  }
+
+  .research-stream.research-stream-theory {
+    --research-accent: #a7bfff;
+    --research-accent-soft: rgba(167, 191, 255, 0.12);
+    --research-accent-border: rgba(167, 191, 255, 0.30);
   }
 
   .research-paper-slides {

@@ -16,8 +16,10 @@ My research lies at the intersection of **machine learning, optimization, and hu
 <div class="research-streams">
   <section class="research-stream">
     <h3 class="research-stream-title">AI for Better Decisions</h3>
-    <h4 class="research-stream-label">Research Methodologies</h4>
-    <p class="research-methodology-description">Analytical &amp; Algorithmic: mathematical modeling, algorithm design, and theoretical analysis.</p>
+    <div class="research-methodology-box">
+      <h4 class="research-stream-label">Research Methodologies</h4>
+      <p class="research-methodology-description">Analytical &amp; Algorithmic: mathematical modeling, algorithm design, and theoretical analysis.</p>
+    </div>
     <ol class="research-bib">
       <li>
         <strong>Decision-Aware Segmentation</strong><br>
@@ -45,10 +47,12 @@ My research lies at the intersection of **machine learning, optimization, and hu
       </li>
     </ol>
   </section>
-  <section class="research-stream">
+  <section class="research-stream research-stream-theory">
     <h3 class="research-stream-title">AI for Better Theory Building in Social Science</h3>
-    <h4 class="research-stream-label">Research Methodologies</h4>
-    <p class="research-methodology-description">Empirical &amp; Experimental: crowdsourcing, surveys, experiments, and data analysis.</p>
+    <div class="research-methodology-box">
+      <h4 class="research-stream-label">Research Methodologies</h4>
+      <p class="research-methodology-description">Empirical &amp; Experimental: crowdsourcing, surveys, experiments, and data analysis.</p>
+    </div>
     <ol class="research-bib">
       <li>
         <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7528559" target="_blank" rel="noopener noreferrer">Artificial Intelligences and Human Scientists Exhibit Complementary Strengths in Theory Building</a><br>
