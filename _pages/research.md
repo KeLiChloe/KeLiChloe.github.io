@@ -23,7 +23,7 @@ My research lies at the intersection of **machine learning, optimization, and hu
     <ol class="research-bib">
       <li>
         <strong>Decision-Aware Segmentation</strong><br>
-        <strong><u>Ke Li</u></strong>, Sandeep Chandukala, Ernst Osinga, and Spyros Zoumpoulis.
+        <strong><u>Ke Li</u></strong>, Spyros Zoumpoulis, Sandeep Chandukala, and Ernst Osinga.
         <em>Working paper; draft available upon request.</em>
         <p class="research-paper-meta"><strong class="research-paper-award">Best Paper Award</strong>, Singapore Rising Scholars Conference (SMU), 2026.</p>
         <div class="research-paper-folds">
